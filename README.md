@@ -1,1 +1,1 @@
-# .github
+AWS SDK for Kotlin integration with Spring Boot
